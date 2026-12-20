@@ -5,7 +5,7 @@ en exploitant de l'information disponible en ligne ?
 
 - **Dataset :** [Video Game Sales with Ratings](https://www.kaggle.com/datasets/rush4ratio/video-game-sales-with-ratings)
 - **Cible :** log(1 + Global_Sales)
-- **Membres :** Camil Bellal (modélisation), Balint Tancredi (), Aurélien Deramaix ()
+- **Membres et rôles :** Camil Bellal (modélisation), Balint Tancredi (), Aurélien Deramaix ()
 
 ## Structure
 | Dossier | Contenu |
