@@ -1,6 +1,6 @@
 # Web Mining MLSMM2153 : Groupe 2
 
-**Question :** peut-on mieux prédire les ventes mondiales d'un jeu vidéo (Global_Sales)
+**Question :** *Peut-on mieux prédire les ventes mondiales d'un jeu vidéo (Global_Sales)*
 en exploitant de l'information disponible en ligne ?
 
 - **Dataset :** [Video Game Sales with Ratings](https://www.kaggle.com/datasets/rush4ratio/video-game-sales-with-ratings)
