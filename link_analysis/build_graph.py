@@ -3,10 +3,9 @@ build_graph.py : Link Analysis sur les hyperliens internes Wikipedia (Jeu -> Jeu
 Projet Web Mining MLSMM2153 - Groupe 2
 
 Produit :
-  - features_graph_temporal.csv : metriques sur snapshots annuels stricts G_{<= t}
-  - features_graph_full.csv     : memes metriques sur le graphe complet (etat 2026)
-  - features_graph_deepwalk.csv : embeddings DeepWalk (16D, Skip-gram)
-  - link_analysis/gephi/        : nodes.csv, edges.csv (utf-8-sig) + .gexf
+  - link_analysis/features_graph.csv : metriques sur snapshots annuels stricts G_{<= t}
+  - link_analysis/features_graph_full_deepwalk.csv : graphe complet (etat 2026) + DeepWalk (16D)
+  - link_analysis/gephi/ : nodes.csv, edges.csv (utf-8-sig) + .gexf
 """
 import json
 import os
@@ -399,9 +398,8 @@ def main():
     df_dw = pd.DataFrame(rows_dw)
 
     for name, df_out in [
-        ("features_graph_temporal.csv", df_temp),
-        ("features_graph_full.csv", df_full),
-        ("features_graph_deepwalk.csv", df_dw),
+        ("link_analysis/features_graph.csv", df_temp),
+        ("link_analysis/features_graph_full_deepwalk.csv", df_full.merge(df_dw, on="game_key")),
     ]:
         assert len(df_out) == len(split_df), f"Nombre de lignes incorrect dans {name}"
         assert df_out.isna().sum().sum() == 0, f"Valeurs manquantes detectees dans {name}"
