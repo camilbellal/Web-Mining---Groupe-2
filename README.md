@@ -46,4 +46,7 @@ mv results.csv results_representations.csv
 # 5. Apport du texte et du graphe
 python modeling/baseline.py --data data/Video_Games_Sales_as_at_22_Dec_2016.csv --extra features_text.csv link_analysis/features_graph.csv
 mv results.csv results_final.csv
+
+# 6. Graphiques et importance des variables : exécuter
+#    modeling/modelisation.ipynb
 ```
