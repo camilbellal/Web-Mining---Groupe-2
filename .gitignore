@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Données brutes Kaggle (téléchargées par data/download_data.py)
+data/Video_Games_Sales_as_at_22_Dec_2016.csv
+
+# Fichiers générés à la racine
+/split.csv
+/results*.csv
