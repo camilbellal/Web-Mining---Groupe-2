@@ -1,0 +1,14 @@
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.7
+networkx>=3.2
+gensim>=4.3
+nltk>=3.8
+sentence-transformers>=3.0
+torch>=2.0
+beautifulsoup4>=4.12
+requests>=2.31
+kagglehub>=0.3
+tqdm>=4.66
