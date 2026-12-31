@@ -22,7 +22,7 @@
 
 ## Installation
 ```
-pip install pandas scikit-learn kagglehub beautifulsoup4 requests gensim nltk sentence-transformers tqdm networkx scipy
+pip install -r requirements.txt
 ```
 
 ## Reproduire les résultats
